@@ -1,0 +1,10 @@
+# File thực thi C++ biên dịch trên Windows
+*.exe
+*.o
+*.out
+
+# File tạm của Python & IDE
+__pycache__/
+*.py[cod]
+.vscode/
+.ipynb_checkpoints/
